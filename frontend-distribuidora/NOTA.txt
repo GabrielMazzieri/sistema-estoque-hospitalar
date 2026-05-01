@@ -1,0 +1,4 @@
+Essa pasta contém apenas o src, para testar é necessário:
+1. Criar o projeto com "npx create-react-app frontend-distribuidora" 
+2. Enviar o comando "npm install"
+3. Inserir o src
